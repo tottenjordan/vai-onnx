@@ -1,0 +1,7 @@
+onnxruntime==1.23.2
+numpy
+protobuf
+fastapi
+uvicorn
+fsspec
+gcsfs
